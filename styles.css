@@ -77,6 +77,22 @@ h2, h3, p { margin-top: 0; }
 .cert-card h3 { font-size: 1.03rem; line-height: 1.35; margin: 0 0 7px; }
 .cert-date { font-size: .62rem; letter-spacing: .08em; margin: 0 0 10px; }
 .cert-link { color: var(--accent); font-size: .7rem; }
+.project-intro { color: var(--muted); max-width: 690px; margin: 0 0 24px; }
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.project-card { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--card-line); transition: border-color .2s, transform .2s; }
+.project-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.project-shot { display: block; aspect-ratio: 8 / 5; overflow: hidden; border-bottom: 1px solid var(--card-line); background: var(--bg); }
+.project-shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.project-text { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+.project-card h3 { font-size: 1.12rem; line-height: 1.35; margin: 0 0 6px; }
+.project-copy { color: var(--muted); font-size: .86rem; line-height: 1.6; margin: 0 0 16px; }
+.project-links { margin: auto 0 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .78rem; }
+.project-links a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.project-links a:hover, .project-more a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.project-note { color: var(--muted); }
+.project-more { color: var(--muted); font-size: .86rem; margin: 22px 0 0; }
+.project-more a { color: var(--accent); text-decoration: none; }
+@media (prefers-reduced-motion: reduce) { .project-card { transition: none; } .project-card:hover { transform: none; } html { scroll-behavior: auto; } }
 .contact { padding: 90px 24px 86px; text-align: center; border-top: 1px solid var(--line); }
 .contact h2 { font-size: clamp(2.7rem, 8vw, 5.4rem); line-height: 1.1; letter-spacing: -.07em; margin: 16px 0 24px; }
 .contact-links { display: flex; justify-content: center; gap: 26px; flex-wrap: wrap; }
@@ -98,6 +114,7 @@ footer { max-width: 1160px; margin: 0 auto; padding: 21px 34px 28px; display: fl
   .skill-logo { width: 43px; height: 43px; }
   .skill-logo.deluge-mark { width: 43px; height: 43px; }
   .skill-logo.canva-mark { width: 62px; height: 43px; }
+  .project-grid { grid-template-columns: 1fr; }
   .cert-grid { grid-template-columns: 1fr; }
   .cert-card { min-height: 132px; padding: 17px; }
   .cert-badge { width: 82px; height: 96px; flex-basis: 82px; }
